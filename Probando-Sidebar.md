@@ -1,1 +1,0 @@
-Descripción de prueba para sidebar
