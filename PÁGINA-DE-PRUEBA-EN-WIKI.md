@@ -1,1 +1,2 @@
 Descripción opcional para segunda página de prueba en wiki.
+![Imagen de prueba para wiki de GitHub](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40aarnlpezsosa%2Fpublicar-un-sitio-web-en-github-pages-b75f60a39207&psig=AOvVaw2Clws05UL24zpUgz79Ews0&ust=1633647149263000&source=images&cd=vfe&ved=0CAkQjRxqFwoTCID35K3wtvMCFQAAAAAdAAAAABAD)
